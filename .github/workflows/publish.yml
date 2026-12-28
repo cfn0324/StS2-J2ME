@@ -1,0 +1,30 @@
+name: Publish verified MIDlet
+on:
+  push:
+    tags: ['v0.6.1']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            StS2.jar
+            StS2.jad
+          sparse-checkout-cone-mode: false
+      - name: Verify the tested package and descriptor
+        run: |
+          echo '69a8cc925ece0095db62fba98c2899e08f8b900ce243060c549049b02e7e71bc  StS2.jar' | sha256sum --check
+          tr -d '\r' < StS2.jad | grep -Fx 'MIDlet-Version: 0.6.1'
+          tr -d '\r' < StS2.jad | grep -Fx "MIDlet-Jar-Size: $(stat -c%s StS2.jar)"
+          tr -d '\r' < StS2.jad | grep -Fx 'MIDlet-Jar-URL: StS2.jar'
+      - name: Publish JAR and JAD
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v0.6.1 StS2.jar StS2.jad --repo "$GITHUB_REPOSITORY" --verify-tag --latest \
+            --title 'StS2 J2ME v0.6.1' --notes '320×240 横屏掌上改编。模拟器直接打开 StS2.jar；需要安装描述文件时将 StS2.jad 与 JAR 放在同一目录。方向键选择，5 确认，0 结束回合。已在 KEmuNN 2.21.4 验证首战。非官方版本，不包含模拟器。'

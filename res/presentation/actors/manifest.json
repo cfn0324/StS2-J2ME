@@ -1,0 +1,2316 @@
+[
+  {
+    "id": "zapbot",
+    "character": false,
+    "source": "animations/monsters/zapbot/zapbot.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "appear",
+      "attack",
+      "die",
+      "hurt",
+      "idle_loop",
+      "_ignore/hurt_old",
+      "_ignore/idle_loop_og",
+      "_ignore/twist"
+    ]
+  },
+  {
+    "id": "wriggler",
+    "character": false,
+    "source": "animations/monsters/wriggler/wriggler.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "die",
+      "hurt",
+      "idle_loop",
+      "_ignore/wig_c",
+      "_ignore/wig_l",
+      "_ignore/wig_r"
+    ]
+  },
+  {
+    "id": "waterfall_giant",
+    "character": false,
+    "source": "animations/monsters/waterfall_giant/waterfall_giant.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "attack_buff",
+      "attack_debuff",
+      "die",
+      "die_loop",
+      "erupt",
+      "heal",
+      "hurt",
+      "idle_loop",
+      "_tracks/buildup1",
+      "_tracks/buildup2",
+      "_tracks/buildup3"
+    ]
+  },
+  {
+    "id": "vine_shambler",
+    "character": false,
+    "source": "animations/monsters/vine_shambler/vine_shambler.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack_chomp",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack_chomp",
+      "attack_swipe",
+      "attack_vines",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "vantom",
+    "character": false,
+    "source": "animations/monsters/vantom/vantom.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "attack_double",
+      "attack_heavy",
+      "buff",
+      "charge_up",
+      "debuff",
+      "die",
+      "hurt",
+      "idle_loop",
+      "_tracks/attack_heavy",
+      "_tracks/charged_0",
+      "_tracks/charged_1",
+      "_tracks/charged_2",
+      "_tracks/charged_3",
+      "_tracks/charge_up_1",
+      "_tracks/charge_up_2",
+      "_tracks/charge_up_3",
+      "_tracks/shrunken",
+      "_tracks/___"
+    ]
+  },
+  {
+    "id": "two_tailed_rat",
+    "character": false,
+    "source": "animations/monsters/two_tailed_rat/two_tailed_rat.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "debuff",
+      "die",
+      "hurt",
+      "idle_loop",
+      "summon"
+    ]
+  },
+  {
+    "id": "twig_slime_s",
+    "character": false,
+    "source": "animations/monsters/twig_slime_s/twig_slime_s.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "cast",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "twig_slime_m",
+    "character": false,
+    "source": "animations/monsters/twig_slime_m/twig_slime_m.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "cast",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "turret_operator",
+    "character": false,
+    "source": "animations/monsters/turret_operator/turret_operator.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "crank",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "tunneler",
+    "character": false,
+    "source": "animations/monsters/tunneler/tunneler.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "burrow",
+      "die",
+      "hidden_attack",
+      "hidden_die",
+      "hidden_loop",
+      "hurt",
+      "idle_loop",
+      "stun",
+      "stunned_hurt",
+      "stunned_loop",
+      "unburrow_attack",
+      "wake_up"
+    ]
+  },
+  {
+    "id": "ruby_raider_tracker",
+    "character": false,
+    "source": "animations/monsters/tracker_ruby_raider/ruby_raider_tracker.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "cast",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "tough_egg",
+    "character": false,
+    "source": "animations/monsters/tough_egg/tough_egg.skel.import",
+    "states": {
+      "idle": "egg_idle_loop",
+      "attack": "egg_hatch",
+      "hit": "egg_hurt",
+      "death": "egg_die"
+    },
+    "animations": [
+      "attack",
+      "die",
+      "egg_die",
+      "egg_hatch",
+      "egg_hurt",
+      "egg_idle_loop",
+      "egg_spawn",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "torch_head_amalgam",
+    "character": false,
+    "source": "animations/monsters/torch_head_amalgam/torch_head_amalgam.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "buff",
+      "debuff",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "toadpole",
+    "character": false,
+    "source": "animations/monsters/toadpole/toadpole.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack_single",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack_single",
+      "attack_single_buffed",
+      "attack_triple",
+      "attack_triple_buffed",
+      "buff",
+      "die",
+      "die_buffed",
+      "hurt",
+      "hurt_buffed",
+      "idle_loop",
+      "idle_loop_buffed"
+    ]
+  },
+  {
+    "id": "thievinghopper",
+    "character": false,
+    "source": "animations/monsters/thieving_hopper/thievinghopper.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "attack_hover",
+      "die",
+      "flee",
+      "flee_hover",
+      "hover_loop",
+      "hurt",
+      "hurt_hover",
+      "idle_loop",
+      "land",
+      "steal",
+      "take_off",
+      "_ignore/attack_hover_classic"
+    ]
+  },
+  {
+    "id": "the_obscura",
+    "character": false,
+    "source": "animations/monsters/the_obscura/the_obscura.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "cast",
+      "cast_intro",
+      "die",
+      "die_intro",
+      "hurt",
+      "hurt_intro",
+      "idle_loop",
+      "intro_loop"
+    ]
+  },
+  {
+    "id": "the_lost",
+    "character": false,
+    "source": "animations/monsters/the_lost/the_lost.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "debuff",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "the_insatiable",
+    "character": false,
+    "source": "animations/monsters/the_insatiable/the_insatiable.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack_bite",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack_bite",
+      "attack_thrash",
+      "die",
+      "eat_player",
+      "hurt",
+      "idle_loop",
+      "intro_hurt",
+      "intro_loop",
+      "liquify_sand",
+      "salivate"
+    ]
+  },
+  {
+    "id": "the_forgotten",
+    "character": false,
+    "source": "animations/monsters/the_forgotten/the_forgotten.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "debuff",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "test_subject",
+    "character": false,
+    "source": "animations/monsters/test_subject/test_subject.skel.import",
+    "states": {
+      "idle": "idle_loop1",
+      "attack": "attack_big1",
+      "hit": "hurt1",
+      "death": "die"
+    },
+    "animations": [
+      "--knockout3",
+      "attack_big1",
+      "attack_big2",
+      "attack_big3",
+      "attack_double1",
+      "attack_double2",
+      "attack_double3",
+      "burn",
+      "die",
+      "heal1",
+      "heal2",
+      "heal3",
+      "hurt1",
+      "hurt2",
+      "hurt3",
+      "idle_loop1",
+      "idle_loop2",
+      "idle_loop3",
+      "knocked_out_loop1",
+      "knocked_out_loop2",
+      "knockout1",
+      "knockout2",
+      "regenerate1",
+      "regenerate2"
+    ]
+  },
+  {
+    "id": "terror_eel",
+    "character": false,
+    "source": "animations/monsters/terror_eel/terror_eel.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "attack_triple",
+      "cast",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "stabbot",
+    "character": false,
+    "source": "animations/monsters/stabbot/stabbot.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "appear",
+      "attack",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "spinytoad",
+    "character": false,
+    "source": "animations/monsters/spiny_toad/spinytoad.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "explode",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "die",
+      "die_naked",
+      "explode",
+      "hurt",
+      "hurt_naked",
+      "idle_loop",
+      "idle_naked_loop",
+      "lick",
+      "protrude"
+    ]
+  },
+  {
+    "id": "spectral_knight",
+    "character": false,
+    "source": "animations/monsters/spectral_knight/spectral_knight.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack_flame",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack_flame",
+      "attack_sword",
+      "debuff",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "soulnexus",
+    "character": false,
+    "source": "animations/monsters/soul_nexus/soulnexus.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "cast",
+      "die",
+      "hurt",
+      "idle_loop",
+      "tracks/empty",
+      "tracks/writhe"
+    ]
+  },
+  {
+    "id": "soul_fysh",
+    "character": false,
+    "source": "animations/monsters/soul_fysh/soul_fysh.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack_beckon",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack_beckon",
+      "attack_debuff",
+      "attack_heavy",
+      "beckon",
+      "die",
+      "die_intangible",
+      "hurt",
+      "hurt_intangible",
+      "idle_loop",
+      "intangible_end",
+      "intangible_loop",
+      "intangible_start"
+    ]
+  },
+  {
+    "id": "sneaky_gremlin",
+    "character": false,
+    "source": "animations/monsters/sneaky_gremlin/sneaky_gremlin.skel.import",
+    "states": {
+      "idle": "awake_loop",
+      "attack": "attack",
+      "hit": "hurt_awake",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "awake_loop",
+      "die",
+      "hurt_awake",
+      "hurt_stunned",
+      "spawn",
+      "stunned_loop",
+      "wake_up"
+    ]
+  },
+  {
+    "id": "snapping_jaxfruit",
+    "character": false,
+    "source": "animations/monsters/snapping_jaxfruit/snapping_jaxfruit.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "cast",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "cast",
+      "charged_loop",
+      "charge_up",
+      "die",
+      "hurt",
+      "hurt_empty",
+      "idle_loop",
+      "idle_loop_empty"
+    ]
+  },
+  {
+    "id": "slumberingbeetle",
+    "character": false,
+    "source": "animations/monsters/slumbering_beetle/slumberingbeetle.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "cast",
+      "die",
+      "hurt",
+      "idle_loop",
+      "roll",
+      "sleep_die",
+      "sleep_loop",
+      "wake_up"
+    ]
+  },
+  {
+    "id": "sludge_spinner",
+    "character": false,
+    "source": "animations/monsters/sludge_spinner/sludge_spinner.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "slam",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "die",
+      "hurt",
+      "idle_loop",
+      "skittish_loop",
+      "slam",
+      "spray",
+      "_tracks/ooze"
+    ]
+  },
+  {
+    "id": "slithering_strangler",
+    "character": false,
+    "source": "animations/monsters/slithering_strangler/slithering_strangler.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "attack_defend",
+      "constrict",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "slimed_berserker",
+    "character": false,
+    "source": "animations/monsters/slimed_berserker/slimed_berserker.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "die",
+      "hug",
+      "hurt",
+      "idle_loop",
+      "vomit"
+    ]
+  },
+  {
+    "id": "skulking_colony",
+    "character": false,
+    "source": "animations/monsters/skulking_colony/skulking_colony.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "attack_buff",
+      "attack_double",
+      "attack_heavy",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "shrinker_beetle",
+    "character": false,
+    "source": "animations/monsters/shrinker_beetle/shrinker_beetle.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "cast",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "sewer_clam",
+    "character": false,
+    "source": "animations/monsters/sewer_clam/sewer_clam.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "buff",
+      "die",
+      "hurt",
+      "idle_loop",
+      "_ignore/attack_straight",
+      "_ignore/die_slower",
+      "_ignore/mouth_back_riggin"
+    ]
+  },
+  {
+    "id": "seapunk",
+    "character": false,
+    "source": "animations/monsters/seapunk/seapunk.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "attack_multi",
+      "cast",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "scroll_of_biting",
+    "character": false,
+    "source": "animations/monsters/scroll_of_biting/scroll_of_biting.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "attack_double",
+      "buff",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "queen",
+    "character": false,
+    "source": "animations/monsters/queen/queen.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "cast",
+      "die",
+      "hurt",
+      "idle_loop",
+      "tracks/empty",
+      "tracks/writhe"
+    ]
+  },
+  {
+    "id": "punch_construct",
+    "character": false,
+    "source": "animations/monsters/punch_construct/punch_construct.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "attack_double",
+      "block",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "phrog_parasite",
+    "character": false,
+    "source": "animations/monsters/phrog_parasite/phrog_parasite.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "cast",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "phantasmal_gardener",
+    "character": false,
+    "source": "animations/monsters/phantasmal_gardener/phantasmal_gardener.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "attack_multi",
+      "block_end",
+      "block_loop",
+      "block_start",
+      "buff",
+      "die",
+      "hurt",
+      "hurt_extended",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "parafright",
+    "character": false,
+    "source": "animations/monsters/parafright/parafright.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "die",
+      "hurt",
+      "hurt_stunned",
+      "idle_loop",
+      "spawn",
+      "stun",
+      "stunned_loop",
+      "wake_up"
+    ]
+  },
+  {
+    "id": "paels_legion",
+    "character": false,
+    "source": "animations/monsters/paels_legion/paels_legion.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "idle_loop",
+      "hit": "idle_loop",
+      "death": "idle_loop"
+    },
+    "animations": [
+      "block",
+      "block_dive",
+      "block_loop",
+      "idle_loop",
+      "sleep",
+      "sleep_loop",
+      "wake_up",
+      "_ignore/pile_rigging"
+    ]
+  },
+  {
+    "id": "owl_magistrate",
+    "character": false,
+    "source": "animations/monsters/owl_magistrate/owl_magistrate.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack_dive",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack_dive",
+      "attack_peck",
+      "die",
+      "die_flying",
+      "fly_loop",
+      "hurt",
+      "hurt_flying",
+      "idle_loop",
+      "take_off"
+    ]
+  },
+  {
+    "id": "ovicopter",
+    "character": false,
+    "source": "animations/monsters/ovicopter/ovicopter.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "buff",
+      "die",
+      "hurt",
+      "idle_loop",
+      "lay"
+    ]
+  },
+  {
+    "id": "osty",
+    "character": false,
+    "source": "animations/monsters/osty/osty.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "attack_poke",
+      "dead_loop",
+      "die",
+      "hurt",
+      "idle_loop",
+      "revive",
+      "_ignore/attack_poke_med_speed",
+      "_ignore/attack_wrestling",
+      "_ignore/idle_loop_natural",
+      "_ignore/wave_gravy"
+    ]
+  },
+  {
+    "id": "noisebot",
+    "character": false,
+    "source": "animations/monsters/noisebot/noisebot.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "cast",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "appear",
+      "cast",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "nibbit",
+    "character": false,
+    "source": "animations/monsters/nibbit/nibbit.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "die",
+      "hiss",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "myte",
+    "character": false,
+    "source": "animations/monsters/myte/myte.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "cast",
+      "die",
+      "hurt",
+      "idle_loop",
+      "suck"
+    ]
+  },
+  {
+    "id": "mecha_knight",
+    "character": false,
+    "source": "animations/monsters/mecha_knight/mecha_knight.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack_cleave",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack_cleave",
+      "attack_flame",
+      "charge",
+      "die",
+      "hurt",
+      "hurt_wound",
+      "idle_loop",
+      "idle_loop_wound",
+      "wind_up"
+    ]
+  },
+  {
+    "id": "mawler",
+    "character": false,
+    "source": "animations/monsters/mawler/mawler.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "die",
+      "hurt",
+      "idle_loop",
+      "roar"
+    ]
+  },
+  {
+    "id": "magi_knight",
+    "character": false,
+    "source": "animations/monsters/magi_knight/magi_knight.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack_bomb",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack_bomb",
+      "attack_ram",
+      "cast_shield",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "louse_progenitor",
+    "character": false,
+    "source": "animations/monsters/louse_progenitor/louse_progenitor.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "attack_web",
+      "curl",
+      "curled_loop",
+      "die",
+      "die_curled",
+      "hurt",
+      "idle_loop",
+      "uncurl"
+    ]
+  },
+  {
+    "id": "living_smog",
+    "character": false,
+    "source": "animations/monsters/living_smog/living_smog.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "debuff",
+      "die",
+      "hurt",
+      "idle_loop",
+      "spawn_bomb"
+    ]
+  },
+  {
+    "id": "living_shield",
+    "character": false,
+    "source": "animations/monsters/living_shield/living_shield.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "barricade_hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "barricade_hurt",
+      "barricade_loop",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "leaf_slime_s",
+    "character": false,
+    "source": "animations/monsters/leaf_slime_s/leaf_slime_s.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "cast",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "leaf_slime_m",
+    "character": false,
+    "source": "animations/monsters/leaf_slime_m/leaf_slime_m.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "cast",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "lagavulin_matriarch",
+    "character": false,
+    "source": "animations/monsters/lagavulin_matriarch/lagavulin_matriarch.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack_double",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "animation",
+      "attack_double",
+      "attack_heavy",
+      "cast",
+      "die",
+      "hurt",
+      "hurt_sleeping",
+      "idle_loop",
+      "sleep_loop",
+      "wake_up",
+      "_tracks/eyes_closed_loop",
+      "_tracks/eyes_dead",
+      "_tracks/eyes_open",
+      "_tracks/eyes_open_loop"
+    ]
+  },
+  {
+    "id": "knowledge_demon",
+    "character": false,
+    "source": "animations/monsters/knowledge_demon/knowledge_demon.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack_heavy",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack_heavy",
+      "attack_light",
+      "attack_medium",
+      "brain_rot",
+      "burnt_loop",
+      "die",
+      "die_burnt",
+      "heal",
+      "hurt",
+      "hurt_burnt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "kin_priest",
+    "character": false,
+    "source": "animations/monsters/kin_priest/kin_priest.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack_grenade",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack_grenade",
+      "attack_laser",
+      "die",
+      "hurt",
+      "idle_loop",
+      "rally",
+      "_ignore/die_old",
+      "_ignore/face_twist",
+      "_ignore/hurt_old",
+      "_ignore/rally_old"
+    ]
+  },
+  {
+    "id": "kin_follower",
+    "character": false,
+    "source": "animations/monsters/kin_follower/kin_follower.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack_boomerang",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack_boomerang",
+      "attack_slash",
+      "buff",
+      "die",
+      "hurt",
+      "idle_loop",
+      "_ignore/buff1"
+    ]
+  },
+  {
+    "id": "kaiser_crab",
+    "character": false,
+    "source": "animations/monsters/kaiser_crab/kaiser_crab.skel.import",
+    "states": {
+      "idle": "body/idle_loop",
+      "attack": "left/attack_double",
+      "hit": "left/hurt",
+      "death": "body/die"
+    },
+    "animations": [
+      "empty",
+      "body/die",
+      "body/idle_loop",
+      "left/attack_double",
+      "left/attack_heavy",
+      "left/attack_med",
+      "left/block",
+      "left/buff",
+      "left/die",
+      "left/hurt",
+      "left/idle_loop",
+      "reactions/attack_left",
+      "reactions/attack_right",
+      "reactions/hurt_left",
+      "reactions/hurt_right",
+      "right/attack",
+      "right/attack_heavy",
+      "right/attack_med",
+      "right/charged_loop",
+      "right/charge_up",
+      "right/die",
+      "right/die_resting",
+      "right/hurt",
+      "right/hurt_charged",
+      "right/hurt_resting",
+      "right/idle_loop",
+      "right/rest_loop",
+      "right/wake_up"
+    ]
+  },
+  {
+    "id": "inklet",
+    "character": false,
+    "source": "animations/monsters/inklet/inklet.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "attack_fast",
+      "attack_triple",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "infested_purifier",
+    "character": false,
+    "source": "animations/monsters/infested_purifier/infested_purifier.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack_double",
+      "hit": "idle_loop",
+      "death": "idle_loop"
+    },
+    "animations": [
+      "attack_double",
+      "attack_missile",
+      "attack_snip",
+      "charged_loop",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "infested_prism",
+    "character": false,
+    "source": "animations/monsters/infested_prism/infested_prism.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "attack_block",
+      "attack_double",
+      "buff",
+      "die",
+      "hurt",
+      "idle_loop",
+      "_ignore/attack_double_alt",
+      "_ignore/die_volatile"
+    ]
+  },
+  {
+    "id": "infested_guardian",
+    "character": false,
+    "source": "animations/monsters/infested_guardian/infested_guardian.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack_double",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack_double",
+      "attack_heavy",
+      "attack_med",
+      "block",
+      "buff",
+      "die",
+      "hurt",
+      "idle_loop",
+      "_ignore/twist"
+    ]
+  },
+  {
+    "id": "hunterkiller",
+    "character": false,
+    "source": "animations/monsters/hunter_killer/hunterkiller.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "attack_triple",
+      "cast",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "haunted_ship",
+    "character": false,
+    "source": "animations/monsters/haunted_ship/haunted_ship.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "attack_triple",
+      "debuff",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "guardbot",
+    "character": false,
+    "source": "animations/monsters/guardbot/guardbot.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "cast",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "appear",
+      "cast",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "gremlin_merc",
+    "character": false,
+    "source": "animations/monsters/gremlin_merc/gremlin_merc.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack_double",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack_double",
+      "attack_single",
+      "die",
+      "hurt",
+      "idle_loop",
+      "Attack single has extra blending frames/blank"
+    ]
+  },
+  {
+    "id": "globe_head",
+    "character": false,
+    "source": "animations/monsters/globe_head/globe_head.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "cast",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "gas_bomb",
+    "character": false,
+    "source": "animations/monsters/gas_bomb/gas_bomb.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "explode",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "die",
+      "explode",
+      "hurt",
+      "idle_loop",
+      "spawn"
+    ]
+  },
+  {
+    "id": "fuzzy_wurm_crawler",
+    "character": false,
+    "source": "animations/monsters/fuzzy_wurm_crawler/fuzzy_wurm_crawler.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "die",
+      "die_puffed",
+      "hurt",
+      "hurt_puffed",
+      "idle_loop",
+      "idle_loop_puffed",
+      "inhale"
+    ]
+  },
+  {
+    "id": "frog_knight",
+    "character": false,
+    "source": "animations/monsters/frog_knight/frog_knight.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "attack_tongue",
+      "buff",
+      "charge",
+      "charge_end",
+      "charge_stat",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "fossil_stalker",
+    "character": false,
+    "source": "animations/monsters/fossil_stalker/fossil_stalker.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "attack_double",
+      "debuff",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "fogmog",
+    "character": false,
+    "source": "animations/monsters/fogmog/fogmog.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "die",
+      "hurt",
+      "idle_loop",
+      "summon"
+    ]
+  },
+  {
+    "id": "flying_mushrooms",
+    "character": false,
+    "source": "animations/monsters/flying_mushrooms/flying_mushrooms.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "cast",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "flailknight",
+    "character": false,
+    "source": "animations/monsters/flail_knight/flailknight.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack_breaker",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack_breaker",
+      "attack_flail",
+      "attack_ram",
+      "buff",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "fat_gremlin",
+    "character": false,
+    "source": "animations/monsters/fat_gremlin/fat_gremlin.skel.import",
+    "states": {
+      "idle": "awake_loop",
+      "attack": "awake_loop",
+      "hit": "hurt_awake",
+      "death": "die"
+    },
+    "animations": [
+      "awake_loop",
+      "die",
+      "flee",
+      "hurt_awake",
+      "hurt_stunned",
+      "spawn",
+      "stunned_loop",
+      "wake_up"
+    ]
+  },
+  {
+    "id": "fabricator",
+    "character": false,
+    "source": "animations/monsters/fabricator/fabricator.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "die",
+      "fabricate",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "eye_with_teeth",
+    "character": false,
+    "source": "animations/monsters/eye_with_teeth/eye_with_teeth.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "idle_loop",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "die",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "exoskeleton",
+    "character": false,
+    "source": "animations/monsters/exoskeleton/exoskeleton.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "attack_heavy",
+      "buff",
+      "cast",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "entomancer",
+    "character": false,
+    "source": "animations/monsters/entomancer/entomancer.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "attack_ranged",
+      "cast",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "devoted_scultpor",
+    "character": false,
+    "source": "animations/monsters/devoted_sculptor/devoted_scultpor.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "cast",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "rockstone",
+    "character": false,
+    "source": "animations/monsters/decimillipede/rockstone.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "idle_loop",
+      "hit": "idle_loop",
+      "death": "idle_loop"
+    },
+    "animations": [
+      "fall1",
+      "fall2",
+      "fall3",
+      "fall4",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "decimillipede3",
+    "character": false,
+    "source": "animations/monsters/decimillipede/decimillipede3.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "alt_track/writhe_attack",
+      "hit": "hurt",
+      "death": "alt_track/writhe_die"
+    },
+    "animations": [
+      "dead_loop",
+      "dead_static",
+      "hurt",
+      "idle_loop",
+      "regenerate",
+      "regenerate2",
+      "wither",
+      "alt_track/writhe_attack",
+      "alt_track/writhe_die",
+      "alt_track/writhe_idle"
+    ]
+  },
+  {
+    "id": "decimillipede2",
+    "character": false,
+    "source": "animations/monsters/decimillipede/decimillipede2.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "alt_track/writhe_attack",
+      "hit": "hurt",
+      "death": "alt_track/writhe_die"
+    },
+    "animations": [
+      "dead_loop",
+      "dead_Static",
+      "hurt",
+      "idle_loop",
+      "regenerate",
+      "regenerate2",
+      "wither",
+      "alt_track/writhe_attack",
+      "alt_track/writhe_die",
+      "alt_track/writhe_idle"
+    ]
+  },
+  {
+    "id": "decimillipede1",
+    "character": false,
+    "source": "animations/monsters/decimillipede/decimillipede1.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "alt_track/writhe_attack",
+      "hit": "hurt",
+      "death": "alt_track/writhe_die"
+    },
+    "animations": [
+      "dead_loop",
+      "dead_static",
+      "hurt",
+      "idle_loop",
+      "regenerate",
+      "wither",
+      "alt_track/writhe_attack",
+      "alt_track/writhe_die",
+      "alt_track/writhe_idle"
+    ]
+  },
+  {
+    "id": "cultists",
+    "character": false,
+    "source": "animations/monsters/cultists/cultists.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "buff",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "cubex_construct",
+    "character": false,
+    "source": "animations/monsters/cubex_construct/cubex_construct.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack_finish",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack_finish",
+      "attack_loop",
+      "burrow",
+      "burrowed_loop",
+      "charge_loop",
+      "charge_start",
+      "die",
+      "hurt",
+      "hurt_idling",
+      "idle_loop",
+      "unburrow"
+    ]
+  },
+  {
+    "id": "crossbow_ruby_raider",
+    "character": false,
+    "source": "animations/monsters/crossbow_ruby_raider/crossbow_ruby_raider.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "die",
+      "die_empty",
+      "hurt",
+      "hurt1",
+      "hurt_empty",
+      "idle_loop",
+      "idle_loop_empty",
+      "reload"
+    ]
+  },
+  {
+    "id": "corpse_slug",
+    "character": false,
+    "source": "animations/monsters/corpse_slug/corpse_slug.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "attack_double",
+      "attack_heavy",
+      "devour_end",
+      "devour_loop",
+      "devour_start",
+      "die",
+      "die_devouring",
+      "hurt",
+      "hurt_devouring",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "chomper",
+    "character": false,
+    "source": "animations/monsters/chomper/chomper.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "cast",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "ceremonial_beast",
+    "character": false,
+    "source": "animations/monsters/ceremonial_beast/ceremonial_beast.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "die",
+      "hurt",
+      "idle_loop",
+      "plow",
+      "plow_end",
+      "plow_end_die",
+      "shrill",
+      "stun",
+      "stun_loop",
+      "wake_up",
+      "_ignore/die_deluxe"
+    ]
+  },
+  {
+    "id": "byrdpip",
+    "character": false,
+    "source": "animations/monsters/byrdpip/byrdpip.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "idle_loop",
+      "death": "idle_loop"
+    },
+    "animations": [
+      "attack",
+      "idle_egg_loop",
+      "idle_loop",
+      "_ignore/attack_rough",
+      "_ignore/attack_silly"
+    ]
+  },
+  {
+    "id": "byrdonis",
+    "character": false,
+    "source": "animations/monsters/byrdonis/byrdonis.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "angry_loop",
+      "attack",
+      "attack_angry",
+      "die",
+      "get_angry",
+      "get_angry_permanently",
+      "get_not_angry",
+      "hurt",
+      "hurt_angry",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "bygone_effigy",
+    "character": false,
+    "source": "animations/monsters/bygone_effigy/bygone_effigy.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "brute_ruby_raider",
+    "character": false,
+    "source": "animations/monsters/brute_ruby_raider/brute_ruby_raider.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "bowlbug",
+    "character": false,
+    "source": "animations/monsters/bowlbug/bowlbug.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "buff",
+      "die",
+      "headbutt",
+      "headbutt_stunned",
+      "hurt",
+      "hurt_stunned",
+      "idle_loop",
+      "spit",
+      "stun",
+      "stunned_loop",
+      "wake_up"
+    ]
+  },
+  {
+    "id": "battleworn_dummy",
+    "character": false,
+    "source": "animations/monsters/battleworn_dummy/battleworn_dummy.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "idle_loop",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "dead_loop",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "axe_bot",
+    "character": false,
+    "source": "animations/monsters/axebot/axe_bot.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "die",
+      "hurt",
+      "idle_loop",
+      "respawn",
+      "sharpen",
+      "special"
+    ]
+  },
+  {
+    "id": "axe_ruby_raider",
+    "character": false,
+    "source": "animations/monsters/axe_ruby_raider/axe_ruby_raider.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "attack2",
+      "attack3",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "assassin_ruby_raider",
+    "character": false,
+    "source": "animations/monsters/assassin_ruby_raider/assassin_ruby_raider.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "die",
+      "hurt",
+      "idle_loop"
+    ]
+  },
+  {
+    "id": "architect",
+    "character": false,
+    "source": "animations/monsters/architect/architect.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "idle_loop"
+    },
+    "animations": [
+      "attack",
+      "hurt",
+      "idle_loop",
+      "_tracks/head_normal",
+      "_tracks/head_reading",
+      "_tracks/head_reading2",
+      "_tracks/head_stop_reading",
+      "_tracks/head_stop_reading2"
+    ]
+  },
+  {
+    "id": "silent",
+    "character": true,
+    "source": "animations/characters/silent/silent.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "cast",
+      "die",
+      "hurt",
+      "idle_loop",
+      "relaxed_loop",
+      "shiv"
+    ]
+  },
+  {
+    "id": "regent_weapon",
+    "character": true,
+    "source": "animations/characters/regent/regent_weapon.skel.import",
+    "states": {
+      "idle": "attack",
+      "attack": "attack",
+      "hit": "attack",
+      "death": "attack"
+    },
+    "animations": [
+      "attack",
+      "attack2"
+    ]
+  },
+  {
+    "id": "regent",
+    "character": true,
+    "source": "animations/characters/regent/regent.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "attack_sovereign",
+      "cast",
+      "die",
+      "hurt",
+      "idle_loop",
+      "relaxed_loop"
+    ]
+  },
+  {
+    "id": "necrobinder",
+    "character": true,
+    "source": "animations/characters/necrobinder/necrobinder.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "cast",
+      "cast_mighty",
+      "die",
+      "hurt",
+      "idle_loop",
+      "nervous_loop",
+      "relaxed_loop",
+      "_ignore/animation",
+      "_ignore/attack_w_settle",
+      "_ignore/extra_assets_pose",
+      "_ignore/sleeve_rigging_pose"
+    ]
+  },
+  {
+    "id": "ironclad",
+    "character": true,
+    "source": "animations/characters/ironclad/ironclad.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "attack_heavy",
+      "cast",
+      "die",
+      "hurt",
+      "idle_loop",
+      "relaxed_loop",
+      "weak_loop"
+    ]
+  },
+  {
+    "id": "defect",
+    "character": true,
+    "source": "animations/characters/defect/defect.skel.import",
+    "states": {
+      "idle": "idle_loop",
+      "attack": "attack",
+      "hit": "hurt",
+      "death": "die"
+    },
+    "animations": [
+      "attack",
+      "cast",
+      "die",
+      "hurt",
+      "idle_loop",
+      "process",
+      "relaxed_loop"
+    ]
+  },
+  {
+    "id": "main_menu_top",
+    "character": false,
+    "source": "animations/backgrounds/mainmenu/top/main_menu_top.skel.import",
+    "states": {
+      "idle": "animation",
+      "attack": "animation",
+      "hit": "animation",
+      "death": "animation"
+    },
+    "animations": [
+      "animation"
+    ]
+  },
+  {
+    "id": "main_menu_logo",
+    "character": false,
+    "source": "animations/backgrounds/mainmenu/logo/main_menu_logo.skel.import",
+    "states": {
+      "idle": "animation",
+      "attack": "animation",
+      "hit": "animation",
+      "death": "animation"
+    },
+    "animations": [
+      "animation"
+    ]
+  },
+  {
+    "id": "main_menu_bottom",
+    "character": false,
+    "source": "animations/backgrounds/mainmenu/bottom/main_menu_bottom.skel.import",
+    "states": {
+      "idle": "animation",
+      "attack": "animation",
+      "hit": "animation",
+      "death": "animation"
+    },
+    "animations": [
+      "animation"
+    ]
+  }
+]

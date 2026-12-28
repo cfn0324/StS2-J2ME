@@ -1,0 +1,7 @@
+Manifest-Version: 1.0
+MIDlet-Name: Slay the Spire 2 (J2ME Demake)
+MIDlet-Version: 0.6.1
+MIDlet-Vendor: Demake
+MIDlet-1: STS2, , sts2.StS2MIDlet
+MicroEdition-Profile: MIDP-2.0
+MicroEdition-Configuration: CLDC-1.1

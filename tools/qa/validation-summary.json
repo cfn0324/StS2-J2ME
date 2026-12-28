@@ -1,0 +1,16 @@
+{
+  "version": "0.6.1",
+  "packaged": true,
+  "jarBytes": 12232915,
+  "skillChecks": 47,
+  "sha256": "69a8cc925ece0095db62fba98c2899e08f8b900ce243060c549049b02e7e71bc",
+  "gameplayAssertions": 630,
+  "presentationChecks": 178,
+  "decoderTests": 2,
+  "flowCompleted": true,
+  "rendered": true,
+  "cards": "606 catalog cards: native-font wrapping, scrolling, upgrade preview, inspection safety and paginated selection checked.",
+  "backgrounds": 64,
+  "vfxChecks": 37,
+  "emulator": "Separate interactive emulator validation; not asserted by this automated runner."
+}
